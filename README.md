@@ -1,6 +1,6 @@
 <img width="577" height="929" alt="Veylune — Главная" src="screenshots/home.png" />
 
-**Актуальная версия: 1.0.0**
+**Актуальная версия: 1.1.0**
 
 [⬇️ Скачать последнюю версию Veylune](https://github.com/semka007129-usex/Veylune/releases/latest)
 
