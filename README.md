@@ -82,3 +82,13 @@
 Если вам нравится Veylune, вы можете поддержать его развитие:
 
 [Поддержать напрямую через СБП](https://c2c.cbrpay.ru/AS1I005K18VR8IPC8559S0M52S6E5JLS)
+
+## Сборка из исходников
+
+Для сборки в Windows нужен .NET 10 SDK. Откройте PowerShell в корне проекта и выполните
+
+```powershell
+dotnet build src/Veylune/Veylune.csproj -c Release
+```
+
+[Код программы](src/Veylune) · [Скрипт сборки приложения](build.ps1) · [Сборка установщика](build-installer.ps1)

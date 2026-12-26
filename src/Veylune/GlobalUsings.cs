@@ -1,0 +1,14 @@
+global using System.IO;
+global using System.Windows;
+global using System.Windows.Controls;
+global using System.Windows.Controls.Primitives;
+global using System.Windows.Input;
+global using System.Windows.Media;
+global using System.Windows.Media.Animation;
+global using System.Windows.Media.Imaging;
+global using System.Windows.Threading;
+global using Veylune.Core;
+global using Veylune.Audio;
+global using Veylune.UI;
+global using Path = System.IO.Path;
+global using Track = Veylune.Core.Track;
